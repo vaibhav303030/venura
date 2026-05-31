@@ -1,0 +1,32 @@
+# Ignore Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore dataset and generated CSV
+Backend/iitb_data.csv
+Backend/IITB.en-hi.en
+Backend/IITB.en-hi.hi
+
+# Ignore model checkpoints and large binaries
+Backend/my_hindi_model/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Node modules
+translatorapp/node_modules/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
